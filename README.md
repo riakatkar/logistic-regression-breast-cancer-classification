@@ -127,7 +127,7 @@ logistic-regression-breast-cancer-classification/
 1. Clone this repository.
 
 ```bash
-git clone 
+git clone https://github.com/riakatkar/logistic-regression-breast-cancer-classification
 ```
 
 2. Install the required libraries.
