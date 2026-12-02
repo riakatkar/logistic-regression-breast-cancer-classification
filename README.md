@@ -144,7 +144,7 @@ jupyter notebook
 
 4. Open `logistic_regression_breast_cancer.ipynb`.
 
-5. Run all cells.
+5. Run all cells
 
 ## Future Improvements
 
